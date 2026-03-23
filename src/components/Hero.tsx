@@ -62,7 +62,7 @@ const Hero = () => {
           className="flex items-center gap-2 text-muted-foreground text-sm mt-6"
         >
           <MapPin className="w-4 h-4" />
-          <span>Port Elizabeth, South Africa</span>
+          <span>Johannesburg & Port Elizabeth, South Africa</span>
         </motion.div>
       </div>
 
