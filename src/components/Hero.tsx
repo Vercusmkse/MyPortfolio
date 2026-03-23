@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Github, Linkedin, Mail, Phone, MapPin, ChevronDown } from "lucide-react";
+import profileImg from "@/assets/profile.jpeg";
 
 const Hero = () => {
   return (
@@ -13,6 +14,9 @@ const Hero = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
+          <div className="mx-auto mb-8 w-32 h-32 sm:w-40 sm:h-40 rounded-full overflow-hidden border-2 border-primary/40 glow-md">
+            <img src={profileImg} alt="Vercus Mkasi" className="w-full h-full object-cover object-top" />
+          </div>
           <p className="text-primary font-display text-sm tracking-[0.3em] uppercase mb-4">
             Software Engineer & Blockchain Developer
           </p>
