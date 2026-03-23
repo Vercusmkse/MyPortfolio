@@ -15,7 +15,7 @@ const skills = [
   },
   {
     category: "Blockchain",
-    items: ["Smart Contracts", "NFTs", "Web3"],
+    items: ["Smart Contracts", "NFTs", "Web3", "Stablecoins", "Tokenization"],
   },
   {
     category: "Tools",
