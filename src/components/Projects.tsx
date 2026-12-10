@@ -1,7 +1,22 @@
 import { motion } from "framer-motion";
-import { ExternalLink, Github, ShieldCheck, Globe } from "lucide-react";
+import { ExternalLink, Github, ShieldCheck, Globe, Compass } from "lucide-react";
 
 const projects = [
+    {
+        title: "Safaric Tours",
+        subtitle: "Kruger Safaris & Booking Platform",
+        icon: Compass,
+        description:
+            "Full-featured tourism and safari booking platform for Kruger National Park, Panorama Route, and Mozambique experiences with multi-currency support and direct WhatsApp booking.",
+        highlights: [
+            "Filterable shared, private 4x4, and custom request safari packages",
+            "Multi-currency switcher (ZAR) and streamlined booking flow",
+            "Dedicated sections for The Big Five, Conservation, and Gallery",
+        ],
+        tech: ["React.js", "TypeScript", "Tailwind CSS", "Responsive UI"],
+        github: "",
+        live: "https://safarictours.com",
+    },
     {
         title: "ChainConfirm",
         subtitle: "Decentralized Escrow & Proof-of-Delivery",
@@ -22,10 +37,10 @@ const projects = [
         subtitle: "Official Platform & Web3 Tech Strategy",
         icon: Globe,
         description:
-            "Designed and engineered the official digital platform for Phucuka Mzansi Foundation, driving technical mentorship and Web3 community initiatives.",
+            "Designed and engineered the official digital platform for Phucuka Mzansi Foundation, supporting student mentorship and Web3 community initiatives.",
         highlights: [
             "End-to-end architecture and responsive web platform deployment",
-            "Technical curriculum mentorship for emerging student developers",
+            "Technical mentorship for emerging student developers",
             "Web3 integration roadmap and organizational tech leadership",
         ],
         tech: ["React.js", "TypeScript", "Tailwind CSS", "Web3"],
@@ -64,7 +79,7 @@ const Projects = () => {
                     </a>
                 </motion.div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                     {projects.map((project, i) => (
                         <motion.article
                             key={project.title}
@@ -72,7 +87,7 @@ const Projects = () => {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 0.5, delay: i * 0.1 }}
-                            className="flex flex-col justify-between p-6 sm:p-7 rounded-xl bg-card border border-border hover:border-primary/40 transition-all duration-300 group"
+                            className="flex flex-col justify-between p-6 rounded-xl bg-card border border-border hover:border-primary/40 transition-all duration-300 group"
                         >
                             <div>
                                 <div className="flex items-start justify-between gap-4 mb-5">
@@ -119,7 +134,7 @@ const Projects = () => {
                                     {project.highlights.map((point) => (
                                         <li
                                             key={point}
-                                            className="text-muted-foreground text-xs sm:text-sm font-body flex items-start gap-2"
+                                            className="text-muted-foreground text-xs font-body flex items-start gap-2 leading-relaxed"
                                         >
                                             <span className="text-primary mt-0.5">›</span>
                                             <span>{point}</span>
@@ -128,7 +143,7 @@ const Projects = () => {
                                 </ul>
                             </div>
 
-                            <div className="flex flex-wrap gap-2 pt-4 border-t border-border/70">
+                            <div className="flex flex-wrap gap-1.5 pt-4 border-t border-border/70">
                                 {project.tech.map((t) => (
                                     <span
                                         key={t}

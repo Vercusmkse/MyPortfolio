@@ -3,6 +3,15 @@ import { Briefcase } from "lucide-react";
 
 const experiences = [
   {
+    role: "Business Analyst",
+    company: "Forge Academy & Labs",
+    description: [
+      "Translating business and stakeholder requirements into clear technical specifications",
+      "Bridging product strategy, process analysis, and software delivery teams",
+    ],
+    tech: ["Business Analysis", "Requirements Gathering", "Process Mapping", "Agile"],
+  },
+  {
     role: "Co-Founder & CTO",
     company: "Phucuka Mzansi Foundation",
     description: [
