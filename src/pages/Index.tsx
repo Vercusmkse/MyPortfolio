@@ -1,21 +1,25 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import Projects from "@/components/Projects";
 import Skills from "@/components/Skills";
 import Experience from "@/components/Experience";
 import Education from "@/components/Education";
 import Contact from "@/components/Contact";
 
 const Index = () => {
-  return (
-    <div className="min-h-screen bg-background">
-      <Navbar />
-      <Hero />
-      <Skills />
-      <Experience />
-      <Education />
-      <Contact />
-    </div>
-  );
+    return (
+        <div className="min-h-screen bg-background">
+            <Navbar />
+            <main>
+                <Hero />
+                <Projects />
+                <Skills />
+                <Experience />
+                <Education />
+                <Contact />
+            </main>
+        </div>
+    );
 };
 
 export default Index;

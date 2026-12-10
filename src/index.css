@@ -26,7 +26,7 @@
     --secondary-foreground: 210 20% 82%;
 
     --muted: 220 14% 14%;
-    --muted-foreground: 215 12% 50%;
+    --muted-foreground: 215 12% 55%;
 
     --accent: 185 80% 55%;
     --accent-foreground: 220 20% 7%;
@@ -51,9 +51,7 @@
     --sidebar-border: 220 14% 18%;
     --sidebar-ring: 185 80% 55%;
   }
-}
 
-@layer base {
   * {
     @apply border-border;
   }
@@ -79,10 +77,20 @@
   .glow-md {
     box-shadow: 0 0 40px -10px hsl(var(--glow-primary) / 0.4);
   }
+
+  .bg-grid-pattern {
+    background-image:
+            linear-gradient(to right, hsl(var(--border) / 0.35) 1px, transparent 1px),
+            linear-gradient(to bottom, hsl(var(--border) / 0.35) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
 }
 
-html {
-  scroll-behavior: smooth;
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
 }
 
 ::selection {
