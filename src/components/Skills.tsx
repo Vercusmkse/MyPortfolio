@@ -8,9 +8,17 @@ const skills = [
     items: ["Python", "Java", "TypeScript", "JavaScript", "Solidity", "Rust"],
   },
   {
-    category: "Frontend",
+    category: "Frontend & Product UI",
     icon: Layout,
-    items: ["React.js", "Next.js", "React Native", "Tailwind CSS", "Bootstrap", "HTML/CSS"],
+    items: [
+      "React.js",
+      "Next.js",
+      "React Native",
+      "Tailwind CSS",
+      "Bootstrap",
+      "Responsive UI",
+      "Booking Flows",
+    ],
   },
   {
     category: "Backend & APIs",
@@ -23,14 +31,22 @@ const skills = [
     items: ["Smart Contracts", "Chainlink", "Web3", "Tokenization", "Stablecoins", "NFTs"],
   },
   {
-    category: "DevOps & Tools",
-    icon: Wrench,
-    items: ["Docker", "CI/CD", "Git / GitHub", "Red Hat"],
+    category: "Business Analysis & Strategy",
+    icon: Compass,
+    items: [
+      "Business Analysis",
+      "Requirements Gathering",
+      "Process Mapping",
+      "Stakeholder Management",
+      "Agile",
+      "Technical Leadership",
+      "Mentorship",
+    ],
   },
   {
-    category: "Engineering & Leadership",
-    icon: Compass,
-    items: ["System Architecture", "AI Systems", "Technical Strategy", "Mentorship"],
+    category: "DevOps & Tools",
+    icon: Wrench,
+    items: ["Docker", "CI/CD", "Git / GitHub", "Red Hat", "SEO & Performance"],
   },
 ];
 
@@ -76,7 +92,7 @@ const Skills = () => {
                     className="p-6 rounded-xl bg-card border border-border hover:border-primary/35 transition-all duration-300 group"
                 >
                   <div className="flex items-center gap-2.5 mb-4">
-                    <group.icon className="w-4 h-4 text-primary" />
+                    <group.icon className="w-4 h-4 text-primary shrink-0" />
                     <h3 className="text-primary font-display font-medium text-sm tracking-wider uppercase">
                       {group.category}
                     </h3>

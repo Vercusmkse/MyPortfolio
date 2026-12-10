@@ -100,10 +100,10 @@ const Projects = () => {
                                                 href={project.github}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
-                                                aria-label={`${project.title} GitHub`}
-                                                className="p-2 rounded-lg border border-border text-muted-foreground hover:text-primary hover:border-primary/40 transition-colors"
+                                                className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-border text-xs font-display text-muted-foreground hover:text-primary hover:border-primary/40 transition-colors"
                                             >
-                                                <Github className="w-4 h-4" />
+                                                <Github className="w-3.5 h-3.5" />
+                                                Code
                                             </a>
                                         )}
                                         {project.live && (
@@ -111,10 +111,10 @@ const Projects = () => {
                                                 href={project.live}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
-                                                aria-label={`${project.title} Live Site`}
-                                                className="p-2 rounded-lg border border-border text-muted-foreground hover:text-primary hover:border-primary/40 transition-colors"
+                                                className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-primary/40 bg-primary/10 text-xs font-display text-primary hover:bg-primary hover:text-primary-foreground transition-colors"
                                             >
-                                                <ExternalLink className="w-4 h-4" />
+                                                Live Site
+                                                <ExternalLink className="w-3.5 h-3.5" />
                                             </a>
                                         )}
                                     </div>

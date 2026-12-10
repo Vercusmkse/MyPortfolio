@@ -4,7 +4,7 @@ import { useForm } from "react-hook-form";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { toast } from "sonner";
-import { Mail, Phone, Github, Linkedin, Globe, Copy, Check, Send } from "lucide-react";
+import { Mail, Phone, Github, Linkedin, Globe, Compass, Copy, Check, Send } from "lucide-react";
 
 const contactSchema = z.object({
   name: z.string().min(2, "Please enter your name"),
@@ -19,6 +19,7 @@ const links = [
   { icon: Phone, label: "072 680 9289", href: "tel:+27726809289" },
   { icon: Github, label: "GitHub", href: "https://github.com/Vercusmkse" },
   { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/vercus-mkasi-b6aa6817b/" },
+  { icon: Compass, label: "Safaric Tours", href: "https://safarictours.com" },
   { icon: Globe, label: "Phucuka Mzansi Foundation", href: "https://www.phucukamzansifoundation.org.za" },
 ];
 
@@ -65,7 +66,7 @@ const Contact = () => {
               Get in <span className="text-gradient">Touch</span>
             </h2>
             <p className="text-muted-foreground font-body max-w-lg">
-              Interested in collaborating on software engineering, blockchain systems, or technical leadership? Send a message or reach out directly.
+              Interested in collaborating on software engineering, blockchain systems, or business analysis? Send a message or reach out directly.
             </p>
           </motion.div>
 
